@@ -1,6 +1,6 @@
 # 声咚咚
 
-<img src="https://gudong.s3.bitiful.net/icon/sheng_dong_dong.png" width="13%" alt="">
+<img src="https://gudong.s3.bitiful.net/icon/audio_ic_launcher.png" width="13%" alt="">
 
 > 让声音随心所欲，简单易用的全能音频工具箱
 

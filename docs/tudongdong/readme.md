@@ -1,6 +1,6 @@
 # 图咚咚
 
-<img src="https://gudong.s3.bitiful.net/icon/tu_dong_dong.png" width="13%" alt="">
+<img src="https://gudong.s3.bitiful.net/icon/tudongdong_icon.png" width="13%" alt="">
 
 > 让图片随心所欲，简单易用、高颜值的全能本地图片处理工具箱
 

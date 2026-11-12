@@ -1,6 +1,6 @@
 # 小牛说
 
-<img src="https://gudong.s3.bitiful.net/icon/niu_shuo.png" width="13%" alt="">
+<img src="https://gudong.s3.bitiful.net/icon/niushuo_icon_1012.png" width="13%" alt="">
 
 > 按住说话，松开即得，AI 驱动的语音写作系统输入法工具
 

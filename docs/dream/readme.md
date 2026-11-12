@@ -1,6 +1,6 @@
 # 梦咚咚
 
-<img src="https://gudong.s3.bitiful.net/icon/dream_icon_1024.png?no-wait=on" width="13%" alt="梦咚咚">
+<img src="https://gudong.s3.bitiful.net/icon/dream_icon_1015.png?no-wait=on" width="13%" alt="梦咚咚">
 
 > 给它一个念头，还你一夜好梦。
 
