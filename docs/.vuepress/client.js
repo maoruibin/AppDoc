@@ -65,6 +65,18 @@ function reportVisit() {
 }
 
 export default defineClientConfig({
+  enhance({ router }) {
+    // 站内点击 /landing/<app>/ 等 public 静态页时，SPA 路由无匹配页会渲染内置 404，
+    // 用户需手动刷新才能看到真页面。这里拦截改为整页跳转，交由服务器直接出静态文件。
+    const STATIC_PREFIXES = ['/landing/']
+    router.beforeEach((to) => {
+      if (STATIC_PREFIXES.some((prefix) => to.path.startsWith(prefix))) {
+        window.location.assign(to.fullPath)
+        return false
+      }
+      return true
+    })
+  },
   setup() {
     const route = useRoute()
 

@@ -45,6 +45,20 @@ header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.9);backdrop
 .nav-cta{margin-left:30px;background:var(--green);color:#fff;padding:8px 20px;border-radius:10px;font-size:14px;font-weight:700;text-decoration:none;transition:all .2s;box-shadow:0 6px 16px -6px rgba(66,184,131,.5);}
 .nav-cta:hover{background:var(--green-deep);transform:translateY(-1px);}
 
+/* 全系产品切换器 */
+.prod-wrap{position:relative;margin-left:26px;}
+.prod-btn{display:inline-flex;align-items:center;gap:5px;background:none;border:none;font-family:var(--sans);font-size:14.5px;font-weight:500;color:var(--ink-2);cursor:pointer;padding:8px 2px;transition:color .2s;}
+.prod-btn:hover{color:var(--green-deep);}
+.prod-btn .caret{transition:transform .2s;}
+.prod-wrap.open .caret{transform:rotate(180deg);}
+.prod-pop{position:absolute;top:calc(100% + 6px);right:-8px;width:330px;background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:0 24px 54px -18px rgba(23,23,23,.28);padding:10px;display:none;grid-template-columns:1fr 1fr;gap:2px;z-index:60;}
+.prod-wrap.open .prod-pop{display:grid;}
+.prod-item{display:flex;align-items:center;gap:10px;padding:8px 10px;border-radius:9px;text-decoration:none;color:var(--ink);font-size:13.5px;font-weight:500;transition:background .15s;white-space:nowrap;}
+.prod-item:hover{background:var(--green-soft);}
+.prod-item img{width:26px;height:26px;border-radius:7px;object-fit:cover;flex-shrink:0;}
+.prod-all{grid-column:1 / -1;border-top:1px solid var(--line);border-radius:0;margin-top:6px;padding-top:12px;color:var(--green-deep);font-weight:700;}
+@media (max-width:960px){.prod-wrap{margin-left:auto;}}
+
 /* ---------- Hero ---------- */
 .hero{padding:92px 0 0;text-align:center;position:relative;}
 .hero::before{content:"";position:absolute;inset:0 0 auto;height:520px;background:
@@ -201,6 +215,10 @@ footer{border-top:1px solid var(--line);background:var(--band);}
       <a href="#pricing">价格</a>
       <a href="/content/">使用文档</a>
     </nav>
+    <div class="prod-wrap" id="prodWrap">
+      <button class="prod-btn" type="button" aria-haspopup="true">咕咚的产品<svg class="caret" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+      <div class="prod-pop" id="prodPop"></div>
+    </div>
     <a class="nav-cta" href="https://www.pgyer.com/content" target="_blank" rel="noopener">下载</a>
   </div>
 </header>
@@ -379,6 +397,7 @@ footer{border-top:1px solid var(--line);background:var(--band);}
       PC 内测 v0.2.51：<a href="https://gudong.s3.bitiful.net/content/release/GoodContent-Windows-v0.2.51.zip" download>Windows 23M</a> · <a href="https://gudong.s3.bitiful.net/content/release/GoodContent-macOS-v0.2.51.zip" download>macOS 33M（通用）</a><br>
       PC 安装：Windows 解压双击 content_dong.exe，SmartScreen 点「更多信息 → 仍要运行」· macOS 拖进应用程序，首次打开右键 →「打开」<br>
       使用文档：<a href="/content/">app.gudong.site/content</a><br>
+      更多出品：<a href="/">咕咚的产品小宇宙</a><br>
       作者：咕咚 · inBox 笔记作者 · 公众号「咕咚同学」
     </div>
   </div>
@@ -412,6 +431,31 @@ if (navDl) {
     navDl.setAttribute('download', '');
     navDl.textContent = '下载 PC 版';
   }
+}
+
+/* 全系产品切换器：数据源 /apps.json（apps.yml 唯一源生成）。
+   注册了 landing 的 App 直达产品主页，其余进 readme 文档页；当前 App 不列出。 */
+const prodWrap = document.getElementById('prodWrap');
+const prodPop = document.getElementById('prodPop');
+if (prodWrap && prodPop) {
+  prodWrap.querySelector('.prod-btn').addEventListener('click', (e) => {
+    e.stopPropagation();
+    prodWrap.classList.toggle('open');
+  });
+  document.addEventListener('click', (e) => {
+    if (!prodWrap.contains(e.target)) prodWrap.classList.remove('open');
+  });
+  fetch('/apps.json').then(r => r.json()).then(list => {
+    const items = list
+      .filter(a => a.name !== '好内容')
+      .sort((a, b) => (a.sort || 999) - (b.sort || 999))
+      .map(a => {
+        const href = a.landing || a.doc || a.download || '/';
+        return `<a class="prod-item" href="${href}"><img src="${a.icon}" alt=""><span>${a.name}</span></a>`;
+      })
+      .join('');
+    prodPop.innerHTML = items + '<a class="prod-item prod-all" href="/">进入咕咚的产品小宇宙 →</a>';
+  }).catch(() => {});
 }
 </script>
 </body>
