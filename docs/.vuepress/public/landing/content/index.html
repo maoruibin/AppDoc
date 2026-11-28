@@ -201,21 +201,22 @@ footer{border-top:1px solid var(--line);background:var(--band);}
       <a href="#pricing">价格</a>
       <a href="/content/">使用文档</a>
     </nav>
-    <a class="nav-cta" href="https://www.pgyer.com/content" target="_blank">下载</a>
+    <a class="nav-cta" href="https://www.pgyer.com/content" target="_blank" rel="noopener">下载</a>
   </div>
 </header>
 
 <!-- Hero -->
 <div class="hero">
   <div class="wrap">
-    <span class="badge reveal in"><i class="dot"></i>本地优先 · 手机 / PC 双端同步</span>
+    <span class="badge reveal in"><i class="dot"></i>PC 内测首发 v0.2.51 · 手机 / PC 双端同步</span>
     <h1 class="reveal in">好文章，就该<span class="mark">存进自己手机里</span>。<br>删文了<span class="red">也还在</span>。</h1>
     <p class="hero-sub reveal in">好内容把微信公众号、博客、社区里的好文章一键存进手机——文字和图片都变成你自己的文件，像读书一样精读划线。</p>
-    <div class="hero-ctas reveal in">
-      <a class="btn btn-primary" href="https://www.pgyer.com/content" target="_blank">下载安卓版 · 蒲公英</a>
-      <a class="btn btn-ghost" href="#features">看看它能做什么</a>
+    <div class="hero-ctas reveal in" id="download">
+      <a class="btn btn-primary dl-btn" data-plat="android" href="https://www.pgyer.com/content" target="_blank" rel="noopener">Android · 蒲公英</a>
+      <a class="btn btn-ghost dl-btn" data-plat="win" href="https://gudong.s3.bitiful.net/content/release/GoodContent-Windows-v0.2.51.zip" download>Windows</a>
+      <a class="btn btn-ghost dl-btn" data-plat="mac" href="https://gudong.s3.bitiful.net/content/release/GoodContent-macOS-v0.2.51.zip" download>macOS</a>
     </div>
-    <p class="hero-note">免费起步（收藏 <b>50</b> 篇，精读功能全开放）· PRO 买断 <b>¥69</b> · 上架应用市场后搜「好内容」</p>
+    <p class="hero-note">免费起步（收藏 <b>50</b> 篇）· PRO 买断 <b>¥69</b> · PC 为内测直链 v0.2.51，首次打开见安装提示</p>
   </div>
   <div class="hero-visual">
     <div class="pc-shell">
@@ -374,7 +375,9 @@ footer{border-top:1px solid var(--line);background:var(--band);}
       </div>
     </div>
     <div class="foot-r">
-      下载：<a href="https://www.pgyer.com/content" target="_blank">pgyer.com/content</a><br>
+      Android：<a href="https://www.pgyer.com/content" target="_blank" rel="noopener">蒲公英 pgyer.com/content</a><br>
+      PC 内测 v0.2.51：<a href="https://gudong.s3.bitiful.net/content/release/GoodContent-Windows-v0.2.51.zip" download>Windows 23M</a> · <a href="https://gudong.s3.bitiful.net/content/release/GoodContent-macOS-v0.2.51.zip" download>macOS 33M（通用）</a><br>
+      PC 安装：Windows 解压双击 content_dong.exe，SmartScreen 点「更多信息 → 仍要运行」· macOS 拖进应用程序，首次打开右键 →「打开」<br>
       使用文档：<a href="/content/">app.gudong.site/content</a><br>
       作者：咕咚 · inBox 笔记作者 · 公众号「咕咚同学」
     </div>
@@ -385,6 +388,31 @@ footer{border-top:1px solid var(--line);background:var(--band);}
 <script>
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{threshold:.12});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+/* 平台感知下载：按 UA 高亮当前平台为主按钮，导航「下载」跟随（无 JS 时默认 Android 蒲公英） */
+const DL_LINKS = {
+  android: { url: 'https://www.pgyer.com/content', main: '下载 Android · 蒲公英' },
+  win:     { url: 'https://gudong.s3.bitiful.net/content/release/GoodContent-Windows-v0.2.51.zip', main: '下载 Windows · 23M' },
+  mac:     { url: 'https://gudong.s3.bitiful.net/content/release/GoodContent-macOS-v0.2.51.zip', main: '下载 macOS · 33M' }
+};
+const plat = /Android/i.test(navigator.userAgent) ? 'android'
+  : /Windows/i.test(navigator.userAgent) ? 'win'
+  : /Mac/i.test(navigator.userAgent) ? 'mac' : 'android';
+document.querySelectorAll('.dl-btn[data-plat]').forEach(el => {
+  const active = el.dataset.plat === plat;
+  el.classList.toggle('btn-primary', active);
+  el.classList.toggle('btn-ghost', !active);
+  if (active) el.textContent = DL_LINKS[plat].main;
+});
+const navDl = document.querySelector('.nav-cta');
+if (navDl) {
+  navDl.href = DL_LINKS[plat].url;
+  if (plat !== 'android') {
+    navDl.removeAttribute('target');
+    navDl.setAttribute('download', '');
+    navDl.textContent = '下载 PC 版';
+  }
+}
 </script>
 </body>
 </html>

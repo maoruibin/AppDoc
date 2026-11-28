@@ -46,3 +46,7 @@
 - **结论**：done（未 push，上线由咕咚决定；push main 后 GitHub Actions 自动部署）
 - **备注**：commit 一并带入工作区既有修正（量咚咚/图咚咚图标包名、下载咚改名、config sidebar 增补），AGENTS.md 重写/devdocs/imagetools 为独立工作流未纳入
 
+## 变更记录
+
+- **2026-11-28 下载区平台感知**（咕咚：PC 内测 v0.2.51 发布，主页要能直接下桌面端/手机端）：Hero 改三平台按钮（Android 蒲公英 / Windows / macOS zip 直链），JS 按 UA 高亮当前平台为主按钮，导航「下载」跟随变「下载 PC 版」；徽标加内测版本号；footer 补三平台链接与安装提示（SmartScreen / 右键打开）。PC zip 直链写死 v0.2.51，PC 发新版需同步更新（后续可在服务器做 latest 稳定链）。
+
