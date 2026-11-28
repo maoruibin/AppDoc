@@ -5,6 +5,11 @@
   2. docs/download.md 下载页 hero + 分类卡片区 — 与首页同一套文案与数据,主点击直达下载,SSR 直出不依赖客户端 JS
   3. docs/README.md 首页的 .app-grid 卡片区 — 与下载页同源,显隐由 visible 控制
   4. config.js 的导航栏「作品集合」下拉 — nav 字段控制(不写则跟随 visible)
+  5. index.scss 导航下拉 icon — 按链接精确匹配注入背景图
+
+landing 字段(可选)= App 自定义产品主页(独立 HTML,放 public/landing/<app>/index.html):
+  注册后导航下拉与首页卡片主链接自动升级为产品主页(landing || doc),nav_link 仍可手动覆盖;
+  不写 landing 则一切默认指 doc(readme 文档页)。互跳由 landing 页与 <app>/readme.md 各自手写入口。
 
 维护 apps.yml 后运行:python3 generate_apps_json.py
 """
@@ -246,14 +251,17 @@ def gen_download_page(apps):
 
 
 def gen_home_grid(apps):
-    """生成 README.md 首页 hero + 分类分区并替换到 <!-- APPS_GRID_START/END --> 标记之间。"""
+    """生成 README.md 首页 hero + 分类分区并替换到 <!-- APPS_GRID_START/END --> 标记之间。
+
+    卡片主链接:landing || doc — 注册了产品主页的 App 点卡片进主页,其余进 readme 文档页。
+    """
     visible = visible_sorted(apps)
     sections = "\n".join(
         render_section(
             label,
             color,
             members,
-            lambda a: render_card(a, a.get("doc", ""), False, home_dl_btn(a)),
+            lambda a: render_card(a, a.get("landing") or a.get("doc", ""), False, home_dl_btn(a)),
         )
         for label, color, members in grouped_sections(visible)
     )
@@ -294,7 +302,8 @@ def nav_entries(apps):
         in_nav = a.get("nav") if a.get("nav") is not None else a.get("visible")
         if not in_nav:
             continue
-        link = a.get("nav_link") or a.get("doc") or ""
+        # 链接优先级:nav_link(手动覆盖) > landing(注册了产品主页) > doc(默认 readme)
+        link = a.get("nav_link") or a.get("landing") or a.get("doc") or ""
         if not link:
             print(f"⚠️  {a.get('name')} 在导航栏展示但没有 doc/nav_link,已跳过", file=sys.stderr)
             continue

@@ -8,7 +8,9 @@
 #   5. nav 字段单独控制导航栏「作品集合」下拉:
 #      不写 nav → 跟随 visible;nav: true + visible: false → 仅导航栏展示(已发布但不上下载页);
 #      nav: false → 导航栏也不展示。nav_link 可单独覆盖导航栏链接(不改动首页/下载页用的 doc)
-#   6. 新增 App 文档目录后必须回来登记,导航栏由脚本生成,config.js 不手改
+#   6. landing 字段(可选)= App 自定义产品主页(独立 HTML,放 .vuepress/public/landing/<app>/index.html)。
+#      注册后导航下拉与首页卡片自动直达产品主页;不写则一切默认指 doc(readme 文档页)
+#   7. 新增 App 文档目录后必须回来登记,导航栏由脚本生成,config.js 不手改
 
 # ===== 已上线(visible: true) =====
 - name: inBox 笔记
@@ -100,7 +102,7 @@
   sort: 9
 
 - name: 图咚咚
-  package: name.gudong.pictoon
+  package: name.gudong.picdong
   icon: https://gudong.s3.bitiful.net/icon/tudongdong_icon.png?no-wait=on
   desc: 简单易用、高颜值的全能本地图片处理工具箱
   download: https://www.pgyer.com/picdong-android
@@ -115,6 +117,7 @@
   desc: 本地优先的稍后阅读与文章精读工具——好文章存进手机，删文了也还在
   download: https://www.pgyer.com/content
   doc: /content/
+  landing: /landing/content/
   category: write
   visible: true
   sort: 11
@@ -272,8 +275,8 @@
   visible: false
   sort: 104
 
-- name: 存咚咚
-  package: site.gudong.dong_download
+- name: 下载咚
+  package: name.gudong.download
   icon: https://gudong.s3.bitiful.net/icon/dongdownload_icon_1030.png
   desc: 把看到的好视频存进自己手机里的媒体存档工具
   download: https://app.gudong.site/download/

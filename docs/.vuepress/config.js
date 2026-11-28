@@ -36,7 +36,7 @@ export default defineUserConfig({
       { text: '咕咚云图', link: '/picplus/' },
       { text: 'PassBox', link: '/passbox/' },
       { text: '图咚咚', link: '/tudongdong/' },
-      { text: '好内容', link: '/content/' },
+      { text: '好内容', link: '/landing/content/' },
       { text: '咚时光', link: '/time/' },
       { text: '听咚咚', link: '/music/' },
       { text: '量咚咚', link: '/measure/' },
@@ -531,6 +531,32 @@ export default defineUserConfig({
         { text: '关于', collapsible: false, children: [
           { text: '为什么', link: '/xiexia/why', children: [] },
           { text: '联系我们', link: '/xiexia/contact', children: [] }
+        ]}
+      ],
+      '/pickup/': [
+        { text: '你好', collapsible: false, children: [
+          { text: '更新日志', link: '/pickup/changelog', children: [] }
+        ]}
+      ],
+      '/todo/': [
+        { text: '你好', collapsible: false, children: [
+          { text: '更新日志', link: '/todo/changelog', children: [] }
+        ]}
+      ],
+      '/picplusflutter/': [
+        { text: '你好', collapsible: false, children: [
+          { text: '更新日志', link: '/picplusflutter/changelog', children: [] }
+        ]}
+      ],
+      '/software/': [
+        { text: '你好', collapsible: false, children: [
+          { text: '软件列表', link: '/software/', children: [] },
+          { text: 'Obsidian', link: '/software/obsidian', children: [] }
+        ]}
+      ],
+      '/donate/': [
+        { text: '你好', collapsible: false, children: [
+          { text: '捐赠', link: '/donate/', children: [] }
         ]}
       ]
     }
