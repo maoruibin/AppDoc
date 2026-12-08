@@ -1,0 +1,21 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E88F78"/>
+      <stop offset="55%" stop-color="#BC513B"/>
+      <stop offset="100%" stop-color="#682315"/>
+    </linearGradient>
+    <filter id="soft-glow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#3D0F06" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+
+  <!-- 丹砂朱红三段对角渐变底板 -->
+  <rect width="512" height="512" rx="116" fill="url(#bg)"/>
+
+  <!-- 汉字「书」· 思源宋体真实轮廓 · 纸感暖白 · 白文藏书印 -->
+  <g transform="translate(123.4,351.0) scale(0.26551,-0.26551)" filter="url(#soft-glow)">
+    <path d="M693 806 683 797C744 755 824 681 856 626C938 588 967 746 693 806ZM515 829 415 840V629H128L137 599H415V372H55L64 342H415V-79H429C454 -79 483 -63 483 -53V342H834C828 201 817 107 796 87C788 80 780 79 762 79C741 79 665 84 622 88L621 72C661 67 705 55 721 44C735 33 740 14 740 -6C782 -6 819 4 843 25C882 59 898 165 904 334C925 335 936 341 944 348L865 413L824 372H749L764 593C781 596 789 598 796 606L725 666L692 629H483V803C506 806 513 815 515 829ZM483 372V599H699L683 372Z" fill="#FFFBF0" stroke="#FFFBF0" stroke-width="49.0"
+          paint-order="stroke" stroke-linejoin="round"/>
+  </g>
+</svg>

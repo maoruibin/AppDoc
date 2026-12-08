@@ -122,6 +122,18 @@
   visible: true
   sort: 11
 
+- name: 书咚咚
+  package: name.gudong.reader
+  icon: https://gudong.s3.bitiful.net/icon/reader-icon.png
+  desc: 本地优先的 EPUB / PDF 阅读器，划线笔记、多端云同步，安静读书
+  download: https://www.pgyer.com/dudongdong
+  doc: /reader/
+  landing: /landing/reader/
+  category: write
+  visible: true
+  badge: NEW
+  sort: 12
+
 - name: 咚时光
   package: name.gudong.time
   icon: https://gudong.s3.bitiful.net/icon/dong-time.png?v=2
@@ -265,15 +277,6 @@
   category: write
   visible: true
   sort: 18
-
-- name: 书咚咚
-  package: name.gudong.reader
-  icon: https://gudong.s3.bitiful.net/icon/reader_icon_1024.png
-  desc: 本地优先的 EPUB 阅读器，划线笔记与书摘分享，安静读书
-  download: https://www.pgyer.com/dudongdong
-  doc: /reader/
-  visible: false
-  sort: 104
 
 - name: 下载咚
   package: name.gudong.download

@@ -12,7 +12,7 @@ sidebar: false
 <h1>我的产品小宇宙</h1>
 <p class="gh-sub">先为自己做，再交给你。这里的每一款应用，我都在每天使用：没有广告、没有后台，你的数据只留在你的设备上——需要同步时，用的也是你自己的网盘。</p>
 <div class="gh-stats">
-<span class="gh-stat"><b>18</b> 款应用</span>
+<span class="gh-stat"><b>19</b> 款应用</span>
 <span class="gh-stat"><b>0</b> 广告</span>
 <span class="gh-stat"><b>0</b> 后台</span>
 <span class="gh-stat"><b>100%</b> 本地优先</span>
@@ -39,10 +39,11 @@ sidebar: false
 </div>
 <div id="gh-sections">
 <section class="gh-section">
-<div class="gh-cat-head"><span class="gh-cat-dot" style="--gh-cat:#2563eb"></span><h2>写与读</h2><span class="gh-cat-count">4 款</span></div>
+<div class="gh-cat-head"><span class="gh-cat-dot" style="--gh-cat:#2563eb"></span><h2>写与读</h2><span class="gh-cat-count">5 款</span></div>
 <div class="gh-grid">
 <div class="gh-item"> <a class="gh-card" href="/inbox/"><span class="gh-icon-well"><img src="https://gudong.s3.bitiful.net/icon/inbox_ic_launcher.png" alt="inBox 笔记"></span><span class="gh-card-main"><span class="gh-card-name">inBox 笔记</span><span class="gh-card-desc">记录灵感、想法的本地化笔记软件</span></span></a><a class="gh-dl" href="https://www.pgyer.com/inbox" target="_blank" rel="noopener" aria-label="下载 inBox 笔记" title="下载 inBox 笔记"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg></a></div>
 <div class="gh-item"> <a class="gh-card" href="/landing/content/"><span class="gh-icon-well"><img src="https://gudong.s3.bitiful.net/icon/content_icon_1011.png" alt="好内容"></span><span class="gh-card-main"><span class="gh-card-name">好内容</span><span class="gh-card-desc">本地优先的稍后阅读与文章精读工具——好文章存进手机，删文了也还在</span></span></a><a class="gh-dl" href="https://www.pgyer.com/content" target="_blank" rel="noopener" aria-label="下载 好内容" title="下载 好内容"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg></a></div>
+<div class="gh-item"> <a class="gh-card" href="/landing/reader/"><span class="gh-icon-well"><img src="https://gudong.s3.bitiful.net/icon/reader-icon.png" alt="书咚咚"></span><span class="gh-card-main"><span class="gh-card-name">书咚咚<span class="gh-badge">NEW</span></span><span class="gh-card-desc">本地优先的 EPUB / PDF 阅读器，划线笔记、多端云同步，安静读书</span></span></a><a class="gh-dl" href="https://www.pgyer.com/dudongdong" target="_blank" rel="noopener" aria-label="下载 书咚咚" title="下载 书咚咚"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg></a></div>
 <div class="gh-item"> <a class="gh-card" href="https://blog.gudong.site/sparrow/"><span class="gh-icon-well"><img src="https://gudong.s3.bitiful.net/icon/maquemd_icon.png?no-wait=on&v=2" alt="麻雀 MD"></span><span class="gh-card-main"><span class="gh-card-name">麻雀 MD</span><span class="gh-card-desc">轻量 Markdown 阅读器，秒开、无账号、无联网权限，桌面版 Sparrow 同步开源</span></span></a><a class="gh-dl" href="https://blog.gudong.site/sparrow/" target="_blank" rel="noopener" aria-label="下载 麻雀 MD" title="下载 麻雀 MD"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg></a></div>
 <div class="gh-item"> <a class="gh-card" href="/xiexia/"><span class="gh-icon-well"><img src="https://gudong.s3.bitiful.net/icon/xiexia_icon.png" alt="写下"></span><span class="gh-card-main"><span class="gh-card-name">写下</span><span class="gh-card-desc">本地优先、一天一页的私人日记，打开就是今天，写下就有过去</span></span></a><a class="gh-dl" href="https://www.pgyer.com/xiexia-android-w" target="_blank" rel="noopener" aria-label="下载 写下" title="下载 写下"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg></a></div>
 </div>

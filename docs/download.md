@@ -10,7 +10,7 @@ title: 下载地址
 <h1>下载地址</h1>
 <p class="gh-sub">先为自己做，再交给你。这里的每一款应用，我都在每天使用：没有广告、没有后台，你的数据只留在你的设备上——需要同步时，用的也是你自己的网盘。</p>
 <div class="gh-stats">
-<span class="gh-stat"><b>18</b> 款应用</span>
+<span class="gh-stat"><b>19</b> 款应用</span>
 <span class="gh-stat"><b>0</b> 广告</span>
 <span class="gh-stat"><b>0</b> 后台</span>
 <span class="gh-stat"><b>100%</b> 本地优先</span>
@@ -18,10 +18,11 @@ title: 下载地址
 </header>
 <div id="gh-sections" class="gh-compact">
 <section class="gh-section">
-<div class="gh-cat-head"><span class="gh-cat-dot" style="--gh-cat:#2563eb"></span><h2>写与读</h2><span class="gh-cat-count">4 款</span></div>
+<div class="gh-cat-head"><span class="gh-cat-dot" style="--gh-cat:#2563eb"></span><h2>写与读</h2><span class="gh-cat-count">5 款</span></div>
 <div class="gh-grid">
 <div class="gh-item"> <a class="gh-card" href="https://www.pgyer.com/inbox" target="_blank" rel="noopener"><span class="gh-icon-well"><img src="https://gudong.s3.bitiful.net/icon/inbox_ic_launcher.png" alt="inBox 笔记"></span><span class="gh-card-main"><span class="gh-card-name">inBox 笔记</span><span class="gh-card-desc">记录灵感、想法的本地化笔记软件</span></span></a><a class="gh-doc" href="/inbox/" target="_blank" rel="noopener" aria-label="查看 inBox 笔记 文档" title="查看 inBox 笔记 文档"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 4h6a4 4 0 0 1 4 4v12a3 3 0 0 0-3-3H2z"/><path d="M22 4h-6a4 4 0 0 0-4 4v12a3 3 0 0 1 3-3h7z"/></svg></a></div>
 <div class="gh-item"> <a class="gh-card" href="https://www.pgyer.com/content" target="_blank" rel="noopener"><span class="gh-icon-well"><img src="https://gudong.s3.bitiful.net/icon/content_icon_1011.png" alt="好内容"></span><span class="gh-card-main"><span class="gh-card-name">好内容</span><span class="gh-card-desc">本地优先的稍后阅读与文章精读工具——好文章存进手机，删文了也还在</span></span></a><a class="gh-doc" href="/content/" target="_blank" rel="noopener" aria-label="查看 好内容 文档" title="查看 好内容 文档"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 4h6a4 4 0 0 1 4 4v12a3 3 0 0 0-3-3H2z"/><path d="M22 4h-6a4 4 0 0 0-4 4v12a3 3 0 0 1 3-3h7z"/></svg></a></div>
+<div class="gh-item"> <a class="gh-card" href="https://www.pgyer.com/dudongdong" target="_blank" rel="noopener"><span class="gh-icon-well"><img src="https://gudong.s3.bitiful.net/icon/reader-icon.png" alt="书咚咚"></span><span class="gh-card-main"><span class="gh-card-name">书咚咚<span class="gh-badge">NEW</span></span><span class="gh-card-desc">本地优先的 EPUB / PDF 阅读器，划线笔记、多端云同步，安静读书</span></span></a><a class="gh-doc" href="/reader/" target="_blank" rel="noopener" aria-label="查看 书咚咚 文档" title="查看 书咚咚 文档"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 4h6a4 4 0 0 1 4 4v12a3 3 0 0 0-3-3H2z"/><path d="M22 4h-6a4 4 0 0 0-4 4v12a3 3 0 0 1 3-3h7z"/></svg></a></div>
 <div class="gh-item"> <a class="gh-card" href="https://blog.gudong.site/sparrow/" target="_blank" rel="noopener"><span class="gh-icon-well"><img src="https://gudong.s3.bitiful.net/icon/maquemd_icon.png?no-wait=on&v=2" alt="麻雀 MD"></span><span class="gh-card-main"><span class="gh-card-name">麻雀 MD</span><span class="gh-card-desc">轻量 Markdown 阅读器，秒开、无账号、无联网权限，桌面版 Sparrow 同步开源</span></span></a></div>
 <div class="gh-item"> <a class="gh-card" href="https://www.pgyer.com/xiexia-android-w" target="_blank" rel="noopener"><span class="gh-icon-well"><img src="https://gudong.s3.bitiful.net/icon/xiexia_icon.png" alt="写下"></span><span class="gh-card-main"><span class="gh-card-name">写下</span><span class="gh-card-desc">本地优先、一天一页的私人日记，打开就是今天，写下就有过去</span></span></a><a class="gh-doc" href="/xiexia/" target="_blank" rel="noopener" aria-label="查看 写下 文档" title="查看 写下 文档"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 4h6a4 4 0 0 1 4 4v12a3 3 0 0 0-3-3H2z"/><path d="M22 4h-6a4 4 0 0 0-4 4v12a3 3 0 0 1 3-3h7z"/></svg></a></div>
 </div>

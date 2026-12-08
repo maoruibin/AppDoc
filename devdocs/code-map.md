@@ -29,6 +29,7 @@
 | `sparrow/` | 麻雀 MD | `com.gudong.sparrow` | 仅 README + changelog + 协议 |
 | `dongalbum/` | 随机相册 | `name.gudong.album` | 全套（2026-11-14 核实，apps.yml 已登记） |
 | `xiexia/` | 写下（目录 2026-11-14 改 DongDiary） | `name.gudong.xiexia` | 全套 |
+| `reader/` | 书咚咚（目录 DongBook，配 `/landing/reader/` 产品主页） | `name.gudong.reader` | 全套 |
 | `health/` | 康咚咚 | `name.gudong.health` | 仅 changelog + private（apps.yml 未登记） |
 | `download/` | 下载咚（1030，2026-11-09 由「存咚咚」更名，包名 site.gudong.dong_download→name.gudong.download） | `name.gudong.download` | 全套（开发中，visible: false） |
 | `pickup/` | 找码咚 | `name.gudong.pickup` | 仅 README（骨架） |

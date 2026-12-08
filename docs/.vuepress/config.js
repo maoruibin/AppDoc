@@ -37,6 +37,7 @@ export default defineUserConfig({
       { text: 'PassBox', link: '/passbox/' },
       { text: '图咚咚', link: '/tudongdong/' },
       { text: '好内容', link: '/landing/content/' },
+      { text: '书咚咚', link: '/landing/reader/' },
       { text: '咚时光', link: '/time/' },
       { text: '听咚咚', link: '/music/' },
       { text: '量咚咚', link: '/measure/' },
