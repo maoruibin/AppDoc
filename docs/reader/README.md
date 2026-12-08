@@ -32,13 +32,14 @@
 ## 平台
 
 - Android（已上线蒲公英）
+- Windows（x64 桌面版 v0.3.6）
 - macOS（通用版 v0.3.6，支持 Apple Silicon & Intel）
-- Windows（桌面端代码已适配，安装包直链即将开放）
 - iOS
 
 ## 下载地址
 
 - Android：[蒲公英下载](https://www.pgyer.com/dudongdong)
+- Windows（33M）：[直接下载 zip](https://gudong.s3.bitiful.net/reader/release/DongBook-Windows-latest.zip)（解压后双击 exe，如遇 SmartScreen 点「更多信息 → 仍要运行」）
 - macOS 通用版（45M）：[直接下载 zip](https://gudong.s3.bitiful.net/reader/release/DongBook-macOS-latest.zip)（解压后拖入「应用程序」，首次打开右键 →「打开」）
 
 ## 反馈

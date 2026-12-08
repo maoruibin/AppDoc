@@ -331,15 +331,15 @@ footer{border-top:1px solid var(--line);background:var(--band);}
 <!-- Hero -->
 <div class="hero">
   <div class="wrap">
-    <span class="badge reveal in"><i class="dot"></i>v0.3.6 已发布 · Android &amp; macOS 通用版 · EPUB &amp; PDF 双端同步</span>
+    <span class="badge reveal in"><i class="dot"></i>v0.3.6 全平台已发布 · Android / macOS / Windows · 双端云同步</span>
     <h1 class="reveal in"><span class="mark">一字一句读书</span>，<br>少整<span class="seal">花里胡哨</span>。</h1>
     <p class="hero-sub reveal in">关掉推荐流，安静读本书。书咚咚是本地优先的 EPUB / PDF 阅读器——把电子书放进自己的书房，划线写想法、多端云盘同步，工具只在需要时出现。</p>
     <div class="hero-ctas reveal in" id="download">
       <a class="btn btn-primary dl-btn" data-plat="android" href="https://www.pgyer.com/dudongdong" target="_blank" rel="noopener">Android · 蒲公英</a>
+      <a class="btn btn-ghost dl-btn" data-plat="win" href="https://gudong.s3.bitiful.net/reader/release/DongBook-Windows-latest.zip" download>Windows · 33M</a>
       <a class="btn btn-ghost dl-btn" data-plat="mac" href="https://gudong.s3.bitiful.net/reader/release/DongBook-macOS-latest.zip" download>macOS · 45M（通用）</a>
-      <a class="btn btn-ghost btn-soon dl-btn" data-plat="win" href="#pc-release">Windows <span class="tag-mini">即将开放</span></a>
     </div>
-    <p class="hero-note">免费起步（书架 <b>20</b> 本）· PRO 早鸟买断 <b>¥69</b> / 年费 <b>¥18</b> · macOS 为通用包 v0.3.6（Apple Silicon / Intel），首次打开见安装提示</p>
+    <p class="hero-note">免费起步（书架 <b>20</b> 本）· PRO 早鸟买断 <b>¥69</b> / 年费 <b>¥18</b> · PC 桌面端 v0.3.6 直链下载，首次打开见安装提示</p>
   </div>
 
   <!-- 双端交互预览（拿到最新 PC / 手机实拍图后可直接替换此区块内 img） -->
@@ -586,12 +586,12 @@ footer{border-top:1px solid var(--line);background:var(--band);}
     <!-- 桌面端发布与安装提示 -->
     <div class="pc-box reveal" id="pc-release">
       <div>
-        <h4>📱 Android 已上架蒲公英 · 🍎 macOS 通用版 v0.3.6 已发布</h4>
-        <p id="pcStatusText">macOS 通用包（45M，支持 M 系列与 Intel）解压后拖进「应用程序」，首次打开右键 →「打开」放行即可；Windows 桌面端已完成代码适配，安装包构建上线后将同步开放直链。</p>
+        <h4>📱 Android + 💻 Windows / macOS 全平台 v0.3.6 均已发布</h4>
+        <p id="pcStatusText">Windows（33M）解压后双击 exe，如遇 SmartScreen 点「更多信息 → 仍要运行」；macOS 通用包（45M，M 系列 / Intel 通吃）拖进「应用程序」，首次打开右键 →「打开」放行即可。</p>
       </div>
       <div class="pc-actions">
-        <a class="btn btn-primary" href="https://gudong.s3.bitiful.net/reader/release/DongBook-macOS-latest.zip" download style="padding:10px 20px;font-size:14px;">下载 macOS（45M）</a>
-        <a class="btn btn-ghost" href="https://www.pgyer.com/dudongdong" target="_blank" rel="noopener" style="padding:10px 20px;font-size:14px;">下载 Android 版</a>
+        <a class="btn btn-primary" href="https://gudong.s3.bitiful.net/reader/release/DongBook-Windows-latest.zip" download style="padding:10px 20px;font-size:14px;">下载 Windows（33M）</a>
+        <a class="btn btn-ghost" href="https://gudong.s3.bitiful.net/reader/release/DongBook-macOS-latest.zip" download style="padding:10px 20px;font-size:14px;">下载 macOS（45M）</a>
       </div>
     </div>
   </div>
@@ -608,8 +608,8 @@ footer{border-top:1px solid var(--line);background:var(--band);}
     </div>
     <div class="foot-r">
       Android v0.3.6：<a href="https://www.pgyer.com/dudongdong" target="_blank" rel="noopener">蒲公英 pgyer.com/dudongdong</a><br>
-      <span id="footPcLine">PC 桌面端 v0.3.6：<a href="https://gudong.s3.bitiful.net/reader/release/DongBook-macOS-latest.zip" download>macOS 45M（通用）</a> · Windows 即将开放</span><br>
-      macOS 安装：解压拖进「应用程序」，首次打开右键 →「打开」<br>
+      <span id="footPcLine">PC 桌面端 v0.3.6：<a href="https://gudong.s3.bitiful.net/reader/release/DongBook-Windows-latest.zip" download>Windows 33M</a> · <a href="https://gudong.s3.bitiful.net/reader/release/DongBook-macOS-latest.zip" download>macOS 45M（通用）</a></span><br>
+      PC 安装：Windows 遇 SmartScreen 点「更多信息 → 仍要运行」· macOS 拖进应用程序，首次右键 →「打开」<br>
       使用文档：<a href="/reader/">app.gudong.site/reader</a><br>
       更多出品：<a href="/">咕咚的产品小宇宙</a><br>
       作者：咕咚 · inBox 笔记作者 · 公众号「咕咚同学」
@@ -632,11 +632,11 @@ document.querySelectorAll('.skin-dot').forEach(btn => {
   });
 });
 
-/* 平台感知下载：按 UA 自动高亮已发布平台的主按钮；Windows zip 上传冰封云后填入 win.url 即可自动点亮 */
+/* 平台感知下载：按 UA 自动高亮当前平台主按钮，导航右上按钮同步跟随 */
 const DL_LINKS = {
   android: { url: 'https://www.pgyer.com/dudongdong', main: '下载 Android · 蒲公英', label: 'Android · 蒲公英', nav: '下载 Android' },
-  mac:     { url: 'https://gudong.s3.bitiful.net/reader/release/DongBook-macOS-latest.zip', main: '下载 macOS · 45M（通用）', label: 'macOS · 45M', nav: '下载 macOS 版' },
-  win:     { url: '', main: '下载 Windows', label: 'Windows', nav: '下载 Windows 版' } // 上传后填 https://gudong.s3.bitiful.net/reader/release/DongBook-Windows-latest.zip
+  win:     { url: 'https://gudong.s3.bitiful.net/reader/release/DongBook-Windows-latest.zip', main: '下载 Windows · 33M', label: 'Windows · 33M', nav: '下载 PC 版' },
+  mac:     { url: 'https://gudong.s3.bitiful.net/reader/release/DongBook-macOS-latest.zip', main: '下载 macOS · 45M（通用）', label: 'macOS · 45M', nav: '下载 PC 版' }
 };
 const detected = /Android/i.test(navigator.userAgent) ? 'android'
   : /Windows/i.test(navigator.userAgent) ? 'win'
@@ -665,12 +665,6 @@ if (navDl && DL_LINKS[plat]) {
     navDl.removeAttribute('target');
     navDl.setAttribute('download', '');
     navDl.textContent = DL_LINKS[plat].nav;
-  }
-}
-if (DL_LINKS.win.url) {
-  const footPc = document.getElementById('footPcLine');
-  if (footPc) {
-    footPc.innerHTML = `PC 桌面端 v0.3.6：<a href="${DL_LINKS.mac.url}" download>macOS 45M（通用）</a> · <a href="${DL_LINKS.win.url}" download>Windows</a>`;
   }
 }
 
