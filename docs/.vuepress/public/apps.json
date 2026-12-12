@@ -6,6 +6,7 @@
     "desc": "记录灵感、想法的本地化笔记软件",
     "download": "https://www.pgyer.com/inbox",
     "doc": "/inbox/",
+    "repo": "thinkflutter",
     "category": "write",
     "visible": true,
     "sort": 1
@@ -17,6 +18,7 @@
     "desc": "简单好用的录音工具，支持 AI 智能转写",
     "download": "https://www.pgyer.com/invoiceyuji",
     "doc": "/voice/",
+    "repo": "InVoice",
     "category": "audio",
     "visible": true,
     "sort": 2
@@ -28,6 +30,7 @@
     "desc": "成为更好的自己，极致简单的习惯打卡软件",
     "download": "https://www.pgyer.com/dianliang",
     "doc": "/light/",
+    "repo": "LightPlus",
     "category": "life",
     "visible": true,
     "sort": 3
@@ -39,6 +42,7 @@
     "desc": "让资产一目了然，简单易用的资产管理软件",
     "download": "https://www.pgyer.com/cangdongdong",
     "doc": "/cang/",
+    "repo": "CangPlus",
     "category": "tools",
     "visible": true,
     "sort": 4
@@ -50,6 +54,7 @@
     "desc": "图床上传 APP，生成 Markdown 链接，兼容主流图床与 GitHub/码云",
     "download": "https://www.pgyer.com/picplus-android",
     "doc": "/picplus/",
+    "repo": "PicPlusFlutter",
     "category": "image",
     "visible": true,
     "sort": 6
@@ -61,6 +66,7 @@
     "desc": "极简离线密码管理器，本地存储不联网",
     "download": "https://www.pgyer.com/passbox-android",
     "doc": "/passbox/",
+    "repo": "PassBox",
     "category": "tools",
     "visible": true,
     "sort": 7
@@ -72,6 +78,7 @@
     "desc": "简单易用、高颜值的全能本地图片处理工具箱",
     "download": "https://www.pgyer.com/picdong-android",
     "doc": "/tudongdong/",
+    "repo": "DongImages",
     "category": "image",
     "visible": true,
     "sort": 10
@@ -83,7 +90,11 @@
     "desc": "本地优先的稍后阅读与文章精读工具——好文章存进手机，删文了也还在",
     "download": "https://www.pgyer.com/content",
     "doc": "/content/",
+    "repo": "GoodContent",
     "landing": "/landing/content/",
+    "pc_latest": "",
+    "win": "https://gudong.s3.bitiful.net/content/release/GoodContent-Windows-latest.zip",
+    "mac": "https://gudong.s3.bitiful.net/content/release/GoodContent-macOS-latest.zip",
     "category": "write",
     "visible": true,
     "sort": 11
@@ -95,7 +106,11 @@
     "desc": "本地优先的 EPUB / PDF 阅读器，划线笔记、多端云同步，安静读书",
     "download": "https://www.pgyer.com/dudongdong",
     "doc": "/reader/",
+    "repo": "DongBook",
     "landing": "/landing/reader/",
+    "pc_latest": "",
+    "win": "https://gudong.s3.bitiful.net/reader/release/DongBook-Windows-latest.zip",
+    "mac": "https://gudong.s3.bitiful.net/reader/release/DongBook-macOS-latest.zip",
     "category": "write",
     "visible": true,
     "badge": "NEW",
@@ -108,6 +123,7 @@
     "desc": "为宝宝记录每一个珍贵时刻的成长记录软件",
     "download": "https://www.pgyer.com/dongshiguang",
     "doc": "/time/",
+    "repo": "DongTime",
     "category": "life",
     "visible": true,
     "sort": 12
@@ -119,6 +135,7 @@
     "desc": "简洁优雅的本地音乐播放器，歌单、歌词、资料库一应俱全",
     "download": "https://www.pgyer.com/tingdongdong-android",
     "doc": "/music/",
+    "repo": "TingDongDong",
     "category": "audio",
     "visible": true,
     "sort": 13
@@ -226,6 +243,7 @@
     "desc": "本地优先、一天一页的私人日记，打开就是今天，写下就有过去",
     "download": "https://www.pgyer.com/xiexia-android-w",
     "doc": "/xiexia/",
+    "repo": "DongDiary",
     "category": "write",
     "visible": true,
     "sort": 18

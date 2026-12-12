@@ -458,5 +458,39 @@ if (prodWrap && prodPop) {
   }).catch(() => {});
 }
 </script>
+<!-- 版本动态化（generate_releases.py 产出 /releases.json）：版本号/包大小/latest 直链运行时填充；fetch 失败静默，页面硬编码兜底 -->
+<script>
+(function () {
+  var SLUG = 'content';
+  fetch('/releases.json', { cache: 'no-cache' })
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (data) {
+      var rel = data && data[SLUG];
+      if (!rel || !rel.version) return;
+      var ver = 'v' + rel.version;
+      var pc = rel.pc || {};
+      var walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+      var nodes = [];
+      while (walker.nextNode()) nodes.push(walker.currentNode);
+      nodes.forEach(function (n) {
+        var ptag = n.parentElement && n.parentElement.tagName;
+        if (ptag === 'SCRIPT' || ptag === 'STYLE') return;
+        var a = n.parentElement && n.parentElement.closest ? n.parentElement.closest('a') : null;
+        var href = a ? (a.getAttribute('href') || '') : '';
+        var t = n.nodeValue;
+        t = t.replace(/v\d+(\.\d+){1,2}/g, ver);
+        if (pc.win && pc.win.size && /Windows/.test(href)) t = t.replace(/\d+(\.\d+)?M/, pc.win.size);
+        if (pc.mac && pc.mac.size && /[Mm]acOS/.test(href)) t = t.replace(/\d+(\.\d+)?M/, pc.mac.size);
+        n.nodeValue = t;
+      });
+      document.querySelectorAll('[data-plat]').forEach(function (a) {
+        var info = pc[a.getAttribute('data-plat')];
+        if (info && info.url && /latest\.zip/.test(info.url)) a.href = info.url;
+        if (info && info.size) a.textContent = a.textContent.replace(/\d+(\.\d+)?M/, info.size);
+      });
+    })
+    .catch(function () {});
+})();
+</script>
 </body>
 </html>
