@@ -154,7 +154,8 @@
     "desc": "macOS / Windows 桌面 Markdown 阅读器，大 JSON 可折叠、一键格式化，开源不到 10MB",
     "download": "https://github.com/maoruibin/sparrow/releases/latest",
     "doc": "/sparrow-desktop/",
-    "nav_link": "/sparrow-desktop/",
+    "landing": "/landing/sparrow/",
+    "nav_link": "/landing/sparrow/",
     "category": "write",
     "visible": true,
     "sort": 15

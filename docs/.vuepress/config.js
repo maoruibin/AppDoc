@@ -42,7 +42,7 @@ export default defineUserConfig({
       { text: '听咚咚', link: '/music/' },
       { text: '量咚咚', link: '/measure/' },
       { text: '麻雀 MD', link: '/sparrow/' },
-      { text: 'Sparrow 麻雀', link: '/sparrow-desktop/' },
+      { text: 'Sparrow 麻雀', link: '/landing/sparrow/' },
       { text: '随机相册', link: '/dongalbum/' },
       { text: '打码咚', link: '/mosaic/' },
       { text: '写下', link: '/xiexia/' },
